@@ -182,7 +182,7 @@ Open them in a browser or through VS Code. Timing values are observations from t
 Install RIDE with the project requirements, then launch it from the virtual environment:
 
 ```powershell
-.\venv\Scripts\python.exe -m ride
+.\venv\Scripts\ride.exe
 ```
 
 In RIDE:
@@ -195,7 +195,7 @@ In RIDE:
 6. Select **Keywords** to inspect reusable database keywords.
 7. Run a suite or test case from RIDE and open the generated report/log.
 
-Environment variables must be set before starting RIDE. Start RIDE from a PowerShell session after importing `.env` with `.\run_tests.ps1` or use `.env` values in your terminal environment.
+RIDE and the command-line runner both load PostgreSQL settings from the project-root `.env` file when the Robot resource is imported. No password needs to be entered in RIDE or displayed in its logs.
 
 ## Security and Least Privilege
 
